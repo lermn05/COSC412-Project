@@ -17,7 +17,7 @@ A Java website for comparing grocery prices in a ZIP code. Created by NJSM Co. (
 
 3. MySQL will ask you to create a root password. **DO NOT FORGET THIS PASSWORD AS YOU WILL NOT BE ABLE TO RUN THE WEBSITE!!!**
 
-4. Create the database by using the **MySQL Command Line Client** by entering:
+4. Create the database by using the **MySQL Command Line Client** by entering: (Remove `)
    `CREATE DATABSE IF NOT EXISTS njsm_grocery`
     `CHARACTER SET utf8mb4 COLLATE utf8mb4 COLLATE utf8mb4_unicode_ci;`
    You can verify if the database was created successfully by entering `SHOW DATABASES`
