@@ -1,0 +1,92 @@
+Product,Store,Price (each),Unit Size,Unit Price,Note,
+,Safeway,0.19,single,0.59/lb,,https://www.safeway.com/shop/pd/banana/184060007
+,Fresh Market,0.26,single,0.69/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/2748189-banana-each
+Banana,Whole Foods,0.18,single,0.59/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-banana-conventional-1-each-b07fyykkqk?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,1.73,bunch (4-6) ct,0.35/lb,,https://giantfood.com/product/chiquita-bananas-apx-4-6-ct-1-bunch/299684
+,Weis,0.59,lb,0.59/lb,,https://www.weismarkets.com/shop/product/bananas/118226
+,Safeway,2,single,3.99/lb,,https://www.safeway.com/shop/pd/organic-honeycrisp-apple/184700411
+,Fresh Market,1.29,single,1.99/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/16614400-honeycrisp-apple-each
+Honeycrisp Apple,Whole Foods,1.5,single,2.99/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-honeycrisp-apple-b000rgzmtq?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,1.19,single,2.99/lb,,https://giantfood.com/product-search/honeycrisp%20apples?searchRef=&semanticSearch=false
+,Weis,2.99,lb,2.99/lb,,https://www.weismarkets.com/shop/product/honeycrisp-apples/118209
+,Safeway,1.99,15 oz,0.13/oz,,https://www.safeway.com/shop/pd/signature-select-beans-black-15-oz/960009146
+,Fresh Market,2.19,15.5 oz,0.14/oz,,https://shop.thefreshmarket.com/store/the-fresh-market/products/35347-goya-premium-black-beans-15-5-oz
+Canned Black Beans,Whole Foods,1.09,15 oz,0.07/oz,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-unsalted-black-beans-15-ounce-b074h58y5b?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,0.89,15.5 oz,0.06/oz,,https://giantfood.com/product/giant-seasoned-black-beans-15-oz-can/356347
+,Weis,0.89,15.5 oz,0.06/oz,,https://www.weismarkets.com/shop/product/weis-quality-black-beans/132217
+,Safeway,1.49,single,1.99/lb,,https://www.safeway.com/shop/search-results.html?q=yellow%20onion&tab=products
+,Fresh Market,1.94,single,2.39/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/3265975-yellow-onion-each
+Yellow Onion,Whole Foods,0.85,single,1.49/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-onion-yellow-conventional-1-each-b07qtzbz2c?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,2.49,3 lb bag,0.83/lb,,https://giantfood.com/product/giant-yellow-onions-bag-3-lb-bag/118794
+,Weis,2.99,3 lb bag,0.99/lb,,https://www.weismarkets.com/shop/product/weis-fresh-from-the-field-premium-yellow-onions/2717844
+,Safeway,3.99,3 lb bag,1.33/lb,,https://www.safeway.com/shop/pd/signature-farms-https://www.safeway.com/shop/pd/signature-farms-onions-red-prepacked-bag-3-lb/184450019
+,Fresh Market,2.09,lb,2.09/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/25368032-produce-red-onions-1-lb
+Red Onion,Whole Foods,0.96,single,1.99/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-red-onion-b0787t926h?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,4.49,2 lb bag,2.49/lb,,https://giantfood.com/product/giant-red-onions-bag-2-lb-bag/347114
+,Weis,2.99,2 lb bag,1.49/lb,,https://www.weismarkets.com/shop/product/weis-fresh-from-the-field-red-onions/2717845
+,Safeway,4.99,4 lb bag,1.25/lb,,https://www.safeway.com/shop/pd/c-and-h-premium-pure-cane-granulated-sugar-bag-4-lb/960041234
+,Fresh Market,4.99,4 lb bag,1.25/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/3072734-domino-premium-pure-cane-granulated-sugar-4-0-lb
+Cane Sugar,Whole Foods,3.65,4 lb bag,0.91/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-cane-sugar-64-ounce-b07nrcp9kk?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,3.39,4 lb bag,0.85/lb,,https://giantfood.com/product/giant-pure-cane-granulated-sugar-4-lb-bag/57517
+,Weis,3.99,4 lb bag,0.99/lb,,https://www.weismarkets.com/shop/product/domino-pure-cane-sugar-bag-summer-baking-cakes-cookies-limited-edition/136200
+,Safeway,4.99,Gallon,4.99/gal,,https://www.safeway.com/shop/pd/lucerne-milk-whole-1-gallon-128-fl-oz/136010121
+,Fresh Market,3.39,1/2 Gallon,6.78/gal,,https://shop.thefreshmarket.com/store/the-fresh-market/products/19476600-the-fresh-market-rbst-free-whole-milk-64-fl-oz
+Whole Milk,Whole Foods,4.89,Gallon,4.89/gal,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-whole-milk-1-gl-b074v3xkvv?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,3.99,Gallon,3.99/gal,,https://giantfood.com/product/giant-vitamin-d-whole-milk-1-gallon/58049
+,Weis,3.99,Gallon,3.99/gal,,https://www.weismarkets.com/shop/product/weis-quality-grade-a-whole-milk/131758
+,Safeway,0.75,each,2.99/lb,,https://www.safeway.com/shop/pd/red-roma-tomato/184570068
+,Fresh Market,0.79,each,3.19/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/3281981-roma-tomato-each
+Roma Tomato,Whole Foods,0.66,each,2.99/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-tomato-roma-conventional-b078w9pf61?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,0.59,each,2.95/lb,,https://giantfood.com/product/plum-roma-tomatoes-1-ea/118576
+,Weis,2.99,lb,2.99/lb,,https://www.weismarkets.com/shop/product/roma-plum-tomatoes/118294
+,Safeway,3.99,22 oz,2.88/lb,,https://www.safeway.com/shop/pd/signature-select-white-sandwich-bread-22-oz/960013141
+,Fresh Market,3.41,0.57/lb,5.99/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/22034998-sliced-country-white-bread-per-lb
+White Bread,Whole Foods,2.69,Lb,2.69/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-classic-white-l-il-loaf-16-oz-b0dpxm6v96?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,1.49,20 Oz,1.12/lb,,https://giantfood.com/product/giant-enriched-roundtop-white-bread-sliced-20-oz-pkg/151480
+,Weis,3.69,20 oz,2.95/lb,,https://www.weismarkets.com/shop/product/wonder-classic-white-bread/141488
+,Safeway,1.99,Dozen,1.99/doz,,https://www.safeway.com/shop/pd/lucerne-farms-eggs-large-cage-free-12-ct/960273951
+,Fresh Market,3.99,Dozen,3.99/doz,,https://shop.thefreshmarket.com/store/the-fresh-market/products/19476026-the-fresh-market-cage-free-brown-eggs-12-ct
+Eggs,Whole Foods,3.99,Dozen,3.99/doz,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-large-white-grade-a-eggs-12-count-12-ct-b0ds2sjy9g?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,2.69,Dozen,2.69/doz,,https://giantfood.com/product/giant-large-white-eggs-12-ct-1-doz/57872
+,Weis,2.49,Dozen,2.49/doz,,https://www.weismarkets.com/shop/product/weis-quality-grade-a-large-fresh-eggs/131788
+,Safeway,5.99,Lb,5.99/lb,,https://www.safeway.com/shop/pd/lucerne-unsalted-sweet-cream-butter-quarters-16-oz/138250170
+,Fresh Market,3.89,Lb,3.89/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/19476550-the-fresh-market-unsalted-butter-16-oz
+Unsalted Butter,Whole Foods,3.39,Lb,3.39/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-unsalted-butter-16-oz-b074vdj7kz?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,3.89,Lb,3.89/lb,,https://giantfood.com/product/giant-unsalted-sweet-cream-butter-sticks-4-ct-16-oz-box/383084
+,Weis,3.79,lb,3.79/lb,,https://www.weismarkets.com/shop/product/weis-quality-unsalted-butter-quarter/131647
+,Safeway,1.67,lb,1.67/lb,,https://www.safeway.com/shop/pd/signature-select-pasta-spaghetti-box-16-oz/128200111
+,Fresh Market,4.19,lb,4.19/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/185822-pasta-garofalo-no-9-spaghetti-16-0-oz
+Spaghetti,Whole Foods,1.69,lb,1.69/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-organic-spaghetti-16-ounce-b074h6g7gx?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,0.88,lb,0.88/lb,,https://giantfood.com/product/giant-spaghetti-pasta-16-oz-box/56514
+,Weis,1,lb,1.00/lb,,https://www.weismarkets.com/shop/product/weis-quality-spaghetti-pasta/132493
+,Safeway,1.99,26 oz,1.22/lb,,https://www.safeway.com/shop/pd/signature-select-iodized-salt-26-oz/114100007
+,Fresh Market,2.59,26 oz,1.59/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/2691028-morton-iodized-salt-26-ounce-26-oz
+Iodized Salt,Whole Foods,2.49,26.5 oz,1.50/lb,Alt item; WF doesn't sell iodized salt,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-sea-salt-fine-26-5-oz-b074j7x1dw?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,0.99,26 oz,0.61/lb,,https://giantfood.com/product/giant-iodized-salt-26-oz-can/58084
+,Weis,0.99,26 oz,0.61/lb,,https://www.weismarkets.com/shop/product/weis-quality-iodized-salt/132711
+,Safeway,4.99,24 fl. Oz,0.21/fl. Oz,,https://www.safeway.com/shop/pd/signature-select-oil-vegetable-pure-24-fl-oz/115150046
+,Fresh Market,8.39,48 fl. Oz,0.17/fl. Oz,,https://shop.thefreshmarket.com/store/the-fresh-market/products/30520175-the-fresh-market-vegetable-oil-48-fl-oz
+Vegetable Oil,Whole Foods,3.99,32 fl. Oz ,0.12/fl. Oz ,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-vegetable-oil-32-fl-oz-b081tr3wv1?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,2.99,24 fl. Oz ,0.12/fl. Oz ,,https://giantfood.com/product/giant-vegetable-oil-24-oz-btl/57266
+,Weis,3.29,32 fl. Oz ,0.10/ fl. Oz,,https://www.weismarkets.com/shop/product/weis-quality-vegetable-oil/132165
+,Safeway,2.99,2 lb bag,1.49/lb,,https://www.safeway.com/shop/pd/signature-select-enriched-long-grain-rice-32-oz/126150019
+,Fresh Market,7.09,3 lb bag,2.36/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/36403-mahatma-extra-long-grain-enriched-rice-3-lb
+White Rice,Whole Foods,5.99,2 lb bag,2.99/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-organic-long-grain-white-rice-32-ounce-b084njhwtq?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,2.29,2 lb bag,1.14/lb,,https://giantfood.com/product/giant-long-grain-white-rice-32-oz-bag/88417
+,Weis,0.99,1 lb bag,0.99/lb,,https://www.weismarkets.com/shop/product/weis-quality-enriched-long-grain-white-rice/2452204
+,Safeway,11.99,lb,11.99/lb,,https://www.safeway.com/shop/pd/signature-select-80-percent-lean-20-percent-fat-ground-beef-1-00-lb/188100054
+,Fresh Market,3.5,7 oz,8.00/lb,Alt item; FM doesn't list GB fat ratings,https://shop.thefreshmarket.com/store/the-fresh-market/products/28109270-the-fresh-market-ground-chuck-patty-7-oz
+80/20 Ground Beef,Whole Foods,6.99,Lb,6.99/lb,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-ground-beef-80-lean-20-fat-16-oz-b0cbd2gvzp?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,7.55,lb,7.55/lb,,https://giantfood.com/product/giant-all-natural-80-lean-20-fat-ground-beef-fresh-apx-1.2-lb/59367
+,Weis,7.29,lb,7.29/lb,,https://www.weismarkets.com/shop/?query=80%2F20%20ground%20beef
+,Safeway,3.99,8 oz,0.49/oz,,https://www.safeway.com/shop/pd/lucerne-cheese-sharp-cheddar-8-oz/137050115
+,Fresh Market,8.99,8 oz,1.12/oz,,https://shop.thefreshmarket.com/store/the-fresh-market/products/116444-red-apple-cheese-sharp-cheddar-8-0-oz
+Block of  Cheddar Cheese,Whole Foods,2.99,8 oz,0.37/oz,,https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-medium-cheddar-bar-8-oz-b074h77y9c?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,2.59,8 oz,0.32/oz,,https://giantfood.com/product/giant-medium-yellow-cheddar-cheese-block-8-oz-pkg/154341
+,Weis,5.49,8 oz,0.69/oz,,https://www.weismarkets.com/shop/product/dietz-watson-cheese-mild-cheddar/431647
+,Safeway,6.99,10 lb bag,0.70/lb,,https://www.safeway.com/shop/pd/signature-select-farms-russet-potatoes-in-bag-10-lb/184500012
+,Fresh Market,1.03,each,1.29/lb,,https://shop.thefreshmarket.com/store/the-fresh-market/products/16621852-russet-potato-each
+Russet Potatoes,Whole Foods,1.42,each,2.29/lb,,https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-organic-russet-potato-b07bbljd8p?ref_=US_OTR_ALL_UFG_WFM_OTHER_0542341
+,Giant,3.99,5 lb bag,0.79/lb,,https://giantfood.com/product/giant-russet-potatoes-bag-5-lb-bag/304001
+,Weis,3.99,5 lb bag,0.79/lb,,https://www.weismarkets.com/shop/product/weis-fresh-from-the-field-russet-potatoes/131491
+,,,,,, 

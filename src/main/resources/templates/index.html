@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NJSM Grocery Compare</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+
+</head>
+
+<body>
+
+
+
+    <div class="main-box home-page">
+
+        <!-- Navigation with real Spring Security login state -->
+        <div class="topbar">
+            <a class="site-brand" th:href="@{/}" aria-label="NJSM Grocery Compare home"><span class="site-brand-icon" aria-hidden="true">🛒</span><span class="site-brand-text"><span class="site-brand-green">NJSM</span> Grocery Compare</span></a>
+            <div class="nav-links">
+                <a class="signin" th:href="@{/lists}" sec:authorize="isAuthenticated()">My Lists</a>
+                <a class="signin" th:href="@{/report}" sec:authorize="hasAnyRole('VERIFIED','ADMIN')">Report Price</a>
+                <a class="signin" th:href="@{/admin}" sec:authorize="hasRole('ADMIN')">Admin</a>
+                <a class="signin" th:href="@{/login}" sec:authorize="isAnonymous()">Sign in</a>
+                <a class="signin" th:href="@{/register}" sec:authorize="isAnonymous()">Register</a>
+                <form th:action="@{/logout}" method="post" sec:authorize="isAuthenticated()">
+                    <button class="bt" type="submit">Logout</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Hero-->
+        <div class="hero">
+            <div class="eyebrow">Smarter grocery shopping</div>
+            <h1 class="headline">Compare prices.<br><span>Save money on every trip.</span></h1>
+            <p class="subtitle">Find the lowest community-reported grocery prices near your ZIP code.</p>
+        </div>
+
+        <!-- Validated Spring Boot GET search -->
+        <div class="card home-alert home-alert-error" th:if="${error}" th:text="${error}"></div>
+        <div class="card home-alert home-alert-success" th:if="${message}" th:text="${message}"></div>
+        <form class="card search-card" th:action="@{/compare}" method="get">
+            <div class="zip-field">
+                <label class="lb" for="zip">ZIP code</label>
+                <input id="zip" class="inputs" name="zip" placeholder="21204" inputmode="numeric" pattern="[0-9]{5}" title="Enter a 5-digit ZIP code" minlength="5" maxlength="5" required>
+            </div>
+            <div class="item-field">
+                <label class="lb" for="item">Grocery item</label>
+                <input id="item" class="inputs" name="q" placeholder="e.g. Whole Milk" list="item-list" required>
+                <datalist id="item-list">
+                    <option th:each="product : ${products}" th:value="${product.productName}"></option>
+                </datalist>
+            </div>
+            <button class="bt" type="submit">Compare prices</button>
+        </form>
+        <!-- Prices are displayed by compare.html using MySQL, not a hardcoded fake result. -->
+
+        <!-- Search Compare Contribute -->
+        <div class="steps-row">
+
+            <!-- Search-->
+            <div class="card step-card">
+                    <div class="step">1</div>
+                    <b>Search</b>
+                    <div class="note">Choose an item and enter a ZIP code.</div>
+            </div>
+
+            <!-- Compare-->
+            <div class="card step-card">
+                    <div class="step">2</div>
+                    <b>Compare</b>
+                    <div class="note">See lowest prices across nearby stores.</div>
+            </div>
+
+            <!-- Contribute-->
+            <div class="card step-card">
+                    <div class="step">3</div>
+                    <b>Contribute</b>
+                    <div class="note">Verified members report updated prices.</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+</html>

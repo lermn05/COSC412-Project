@@ -1,0 +1,5 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout :: layout(~{::content})}"><body><section th:fragment="content">
+<div class="heading"><div><span class="eyebrow">YOUR ACCOUNT</span><h1>My grocery lists</h1><p>Organize groceries and compare entire cart prices.</p></div></div>
+<div class="panel"><h2>New grocery list</h2><form th:action="@{/lists}" method="post" class="search"><label>Name<input name="name" placeholder="Weekly groceries" maxlength="100" required></label><button>Create list</button></form></div>
+<div class="grid"><a class="list-card" th:each="l:${lists}" th:href="@{/lists/{id}(id=${l.listID})}"><h3 th:text="${l.listName}"></h3><small th:text="${#temporals.format(l.dateCreated,'MMM d, yyyy')}"></small><p>View and compare →</p></a></div>
+</section></body></html>

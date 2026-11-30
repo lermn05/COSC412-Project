@@ -1,0 +1,36 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout :: layout(~{::content})}"><body><section th:fragment="content">
+<div class="heading"><div><span class="eyebrow">ADMINISTRATION</span><h1>Review & verification</h1><p>Protect the integrity of community price reports.</p></div></div>
+<div class="panel"><h2>Pending price reports</h2><p th:if="${#lists.isEmpty(pending)}">Nothing pending.</p><div class="review" th:each="s:${pending}"><div><strong th:text="${s.priceRecord.product.productName}"></strong><p th:text="${s.priceRecord.store.storeName}+' · $'+${s.submittedPrice}+' · by '+${s.user.username}"></p><p th:if="${s.submittedPackageSize != null}" th:text="'Reported package: ' + ${s.submittedPackageSize} + ' ' + ${s.submittedPackageUnit}"></p></div><div class="actions"><form th:action="@{/admin/review/{id}/approve(id=${s.submissionID})}" method="post"><button class="small">Approve</button></form><form th:action="@{/admin/review/{id}/reject(id=${s.submissionID})}" method="post"><button class="danger small">Reject</button></form></div></div></div>
+<div class="panel"><h2>Registered users</h2><div class="review" th:each="u:${users}"><div><strong th:text="${u.username}"></strong><p th:text="${u.email}+' · '+(${u.isVerified} ? 'Verified' : 'Not verified')"></p></div><form th:action="@{/admin/verify/{id}(id=${u.userID})}" method="post"><button class="small alt" th:text="${u.isVerified} ? 'Revoke verification' : 'Verify user'"></button></form></div></div>
+<div class="panel"><h2>Store locations</h2><p>Please verify locations before submitting; Enter the street address, city, state and ZIP code.</p>
+<div th:each="s:${stores}" class="review"><div><strong th:text="${s.storeName}"></strong><p th:text="${s.demoLocation} ? 'Demonstration location — needs verification' : 'Location entered by administrator'"></p></div>
+<form method="post" th:action="@{/admin/stores/{id}(id=${s.storeID})}" class="form location-form">
+<input name="address" th:value="${s.demoLocation} ? '' : ${s.address}" placeholder="Street address" maxlength="150">
+<input name="city" th:value="${s.demoLocation} ? '' : ${s.city}" placeholder="City" maxlength="50">
+<input name="state" th:value="${s.demoLocation} ? '' : ${s.state}" placeholder="State" maxlength="50">
+<input name="zip" th:value="${s.zipCode}" pattern="[0-9]{5}" maxlength="5" required>
+<button class="small">Save location</button></form></div>
+<h3>Add a new store</h3><form th:action="@{/admin/stores}" method="post" class="form"><input name="storeName" placeholder="Store name" required maxlength="100"><input name="address" placeholder="Street address" maxlength="150"><input name="city" placeholder="City" maxlength="50"><input name="state" placeholder="State" maxlength="50"><input name="zip" placeholder="ZIP" pattern="[0-9]{5}" maxlength="5" required><button>Add store</button></form></div>
+<div class="panel"><h2>Add grocery product</h2>
+<p>Save a new product, then optionally assign its store price. Products can be sold at many stores without duplicate product records.</p>
+<form th:action="@{/admin/products}" method="post" class="form">
+<label for="new-product-name">Product name</label><input id="new-product-name" name="productName" placeholder="e.g. Orange Juice" required maxlength="100">
+<label for="new-product-category">Category</label><input id="new-product-category" name="category" placeholder="e.g. Beverages" maxlength="50">
+<label for="new-product-unit">Unit / package description</label><input id="new-product-unit" name="unit" placeholder="e.g. 52 fl oz" maxlength="30">
+<h3>Optional: Store price</h3><p>Fill in both fields to add a price now, or leave both blank to add only the product.</p>
+<label for="new-product-store">Grocery store</label>
+<select id="new-product-store" name="storeId"><option value="">No store yet</option><option th:each="s : ${stores}" th:value="${s.storeID}" th:text="${s.storeName} + ' (' + ${s.zipCode} + ')'">Store</option></select>
+<label for="new-product-price">Price ($)</label><input id="new-product-price" name="price" type="number" min="0.01" max="99999999.99" step="0.01" placeholder="e.g. 3.99">
+<label>Package size (optional; enter with unit)</label><input name="packageSize" type="number" min="0.001" step="0.001" placeholder="e.g. 32">
+<label>Package unit</label><select name="packageUnit"><option value="">Select package unit</option><optgroup label="Weight"><option value="oz">oz</option><option value="lb">lb</option><option value="g">g</option><option value="kg">kg</option></optgroup><optgroup label="Volume"><option value="fl oz">fl oz</option><option value="cup">cup</option><option value="pt">pint</option><option value="qt">quart</option><option value="gal">gallon</option><option value="ml">ml</option><option value="l">liter</option></optgroup><optgroup label="Count"><option value="each">each</option><option value="dozen">dozen</option></optgroup></select>
+<button>Add product</button></form></div>
+<div class="panel"><h2>Manage Product Prices</h2>
+<p>Choose an existing product and grocery store to update price and package quantity. Comparable units are normalized to oz, fl oz, or each. Leave size and unit empty to retain a previously saved package size. One product can have different prices at different stores. Admin price changes take effect immediately; community-submitted prices still require approval.</p>
+<form th:action="@{/admin/prices}" method="post" class="form">
+<label for="price-product">Product</label><select id="price-product" name="productId" required><option value="">Select product</option><option th:each="p : ${products}" th:value="${p.productID}" th:text="${p.productName}">Product</option></select>
+<label for="price-store">Store</label><select id="price-store" name="storeId" required><option value="">Select store</option><option th:each="s : ${stores}" th:value="${s.storeID}" th:text="${s.storeName} + ' (' + ${s.zipCode} + ')'">Store</option></select>
+<label for="existing-product-price">Price ($)</label><input id="existing-product-price" name="price" type="number" min="0.01" max="99999999.99" step="0.01" placeholder="e.g. 4.49" required>
+<label>Package size (optional; enter with unit)</label><input name="packageSize" type="number" min="0.001" step="0.001" placeholder="e.g. 32">
+<label>Package unit</label><select name="packageUnit"><option value="">Select package unit</option><optgroup label="Weight"><option value="oz">oz</option><option value="lb">lb</option><option value="g">g</option><option value="kg">kg</option></optgroup><optgroup label="Volume"><option value="fl oz">fl oz</option><option value="cup">cup</option><option value="pt">pint</option><option value="qt">quart</option><option value="gal">gallon</option><option value="ml">ml</option><option value="l">liter</option></optgroup><optgroup label="Count"><option value="each">each</option><option value="dozen">dozen</option></optgroup></select>
+<button>Save store price</button></form></div>
+</section></body></html>
